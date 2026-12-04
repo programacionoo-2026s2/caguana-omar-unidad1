@@ -69,3 +69,15 @@ Aprendí que el orden de los case en un switch es importante porque Go ejecuta s
 Se creó una función variádica para calcular la nota menor, la mayor y el promedio. Se practicó el uso de slices, resultados con nombre y el manejo de errores mediante un error centinela.
 Se documentó la función estadisticas y se realizaron comprobaciones de formato y análisis del código con las herramientas de Go.
 
+
+## 04-taller2 - Calculadora en Go
+
+En este taller aprendí a crear una calculadora que funciona desde la terminal utilizando el lenguaje Go.
+
+Aprendí a recibir argumentos mediante os.Args, convertir textos en números con strconv.ParseFloat y utilizar switch para seleccionar las operaciones matemáticas.
+
+También aprendí a controlar errores, mostrar mensajes mediante stderr y utilizar códigos de salida con os.Exit.
+
+Una de las partes importantes fue comprobar que el segundo operando no fuera cero antes de realizar una división. Además, aprendí la diferencia entre utilizar x y * como operadores de multiplicación en la terminal.
+
+
