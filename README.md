@@ -72,3 +72,7 @@ Programa en Go que utiliza funciones variádicas, resultados con nombre y errore
 
 [Ver taller 05-taller1](./05-taller1/)
 El taller también incluye documentación sobre la validación del programa y el uso de funciones variádicas.
+
+## [04-taller2](./04-taller2/README.md): Calculadora en Go con operaciones matemáticas, validación de argumentos y manejo de errores.
+
+## [07-taller1](./07-taller1/README.md): Structs en Go, creación de libros, copia, punteros y structs anidados.

@@ -80,4 +80,16 @@ También aprendí a controlar errores, mostrar mensajes mediante stderr y utiliz
 
 Una de las partes importantes fue comprobar que el segundo operando no fuera cero antes de realizar una división. Además, aprendí la diferencia entre utilizar x y * como operadores de multiplicación en la terminal.
 
+## 07-taller1 - Structs en Go
+
+En este taller aprendí a crear estructuras utilizando structs en Go para organizar los datos de libros y autores.
+
+También aprendí la diferencia entre pasar una estructura por copia y utilizar punteros para modificar el valor original.
+
+Una de las pruebas que realicé fue quitar el símbolo & al llamar a una función que recibe un puntero. Esto produjo un error que me permitió comprender mejor cómo funcionan los punteros en Go.
+
+Finalmente, ejecuté el programa y comprobé que los resultados fueran los esperados.
+
+
+
 
